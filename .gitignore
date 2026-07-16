@@ -5,3 +5,4 @@ backend/static/videos/*
 !backend/static/videos/.gitkeep
 .env.local
 *.log
+/downloaded/*.ts
