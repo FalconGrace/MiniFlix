@@ -1,0 +1,7 @@
+node_modules/
+backend/temp/*
+!backend/temp/.gitkeep
+backend/static/videos/*
+!backend/static/videos/.gitkeep
+.env.local
+*.log
